@@ -1,0 +1,18 @@
+import Interview from "./transcripts/interview.vmlt"
+import OfficeCutaways from "./sequences/office-cutaways.vml"
+
+<Asset id="phone-drawer" file="./media/drawer.mov" note="Close-up of a phone being placed into a drawer." />
+<Asset id="calendar-build" file="./media/calendar.MP4" note="Screen capture style shot of a packed calendar." />
+<Asset id="desk-reset" file="./media/desk.MP4" note="Hands clearing the desk and resetting the workspace." />
+
+<Sequence id="main">
+  <Storyline>
+    <Transcript ref={Interview} expose="segments" />
+    <Gap duration="1s" />
+  </Storyline>
+
+  <Clip ref="phone-drawer" range="6s..8s" on="osqyor" class="zoom-to-face" />
+  <Clip ref="desk-reset" range="6s..8s" on="osqyor" />
+  <Title on="fybixu">B-roll over the turn</Title>
+  <OfficeCutaways on="itieos" offset="0.2s" />
+</Sequence>

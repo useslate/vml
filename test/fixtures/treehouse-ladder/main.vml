@@ -1,0 +1,43 @@
+import Interview from "./transcripts/interview.vmlt"
+import OfficeCutaways from "./sequences/office-cutaways.vml"
+
+<Project id="treehouse-ladder" name="Treehouse Ladder" defaultOutput="vertical-1080p30" />
+<Output profile="vertical-1080p30" background="#0a0d18" />
+
+<Asset id="talking-head" file="./media/interview.mov" transcript="./transcripts/interview.vmlt" note="Primary A-roll interview take for the treehouse video." />
+<Asset id="phone-drawer" file="./media/drawer.mov" note="Close-up of a phone being placed into a drawer." />
+<Asset id="calendar-build" file="./media/calendar.MP4" note="Screen capture style shot of a packed calendar." />
+<Asset id="desk-reset" file="./media/desk.MP4" note="Hands clearing the desk and resetting the workspace." />
+
+<Sequence id="main" name="Main" output="vertical-1080p30">
+  <Track id="storyline" role="storyline" name="A-roll" />
+  <Track id="graphics" role="graphics" name="Graphics" />
+  <Track id="captions" role="captions" name="Captions" />
+  <Track id="music" role="audio" name="Music" />
+
+  <Captions component="captions" />
+
+  <Storyline>
+    <Clip ref="talking-head" segment="osqyor" uid="ln_osqyor" />
+    <Gap duration="0.4s" />
+    <Clip uid="cut_calendar_build" ref="calendar-build" range="0s..2s" track="storyline" />
+    <Clip ref="talking-head" segment="itieos" uid="ln_itieos" />
+    <Clip ref="talking-head" segment="fybixu" uid="ln_fybixu" />
+    <Clip ref="talking-head" segment="445bqr" uid="ln_445bqr" />
+    <Gap duration="1s" />
+  </Storyline>
+
+  <Clip ref="phone-drawer" range="6s..8s" on="osqyor" class="zoom-to-face" />
+  <Clip ref="desk-reset" range="6s..8s" on="osqyor" />
+  <Shape uid="shape_turn_card" kind="rectangle" on="osqyor" track="graphics" duration="1.2s">
+    <Transform x={0.5} y={0.78} />
+    <Style fill="#101827" borderRadius={18} opacity={0.82} />
+  </Shape>
+  <Text uid="ttl_three_days" on="itieos" duration="1.4s" track="graphics">
+    Three days later
+    <Transform x={0.5} y={0.8} rotation="0deg" />
+    <Typography color="#ffffff" fontSize={64} fontWeight={700} textAlign="center" />
+  </Text>
+  <Title on="fybixu">B-roll over the turn</Title>
+  <OfficeCutaways on="itieos" offset="0.2s" />
+</Sequence>

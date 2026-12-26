@@ -1,0 +1,788 @@
+{
+ "version": "vml/facts@2",
+ "assets": {
+  "take": {
+   "duration": "20.166667s",
+   "width": 1280,
+   "height": 720,
+   "hasAudio": true,
+   "silences": [
+    {
+     "start": {
+      "num": 67,
+      "den": 125
+     },
+     "end": {
+      "num": 779,
+      "den": 1000
+     }
+    },
+    {
+     "start": {
+      "num": 1083,
+      "den": 1000
+     },
+     "end": {
+      "num": 144,
+      "den": 125
+     }
+    },
+    {
+     "start": {
+      "num": 2059,
+      "den": 1000
+     },
+     "end": {
+      "num": 57,
+      "den": 25
+     }
+    },
+    {
+     "start": {
+      "num": 2819,
+      "den": 1000
+     },
+     "end": {
+      "num": 767,
+      "den": 250
+     }
+    },
+    {
+     "start": {
+      "num": 3501,
+      "den": 1000
+     },
+     "end": {
+      "num": 4609,
+      "den": 1000
+     }
+    },
+    {
+     "start": {
+      "num": 983,
+      "den": 200
+     },
+     "end": {
+      "num": 623,
+      "den": 125
+     }
+    },
+    {
+     "start": {
+      "num": 683,
+      "den": 100
+     },
+     "end": {
+      "num": 3877,
+      "den": 500
+     }
+    },
+    {
+     "start": {
+      "num": 8857,
+      "den": 1000
+     },
+     "end": {
+      "num": 997,
+      "den": 100
+     }
+    },
+    {
+     "start": {
+      "num": 11427,
+      "den": 1000
+     },
+     "end": {
+      "num": 1438,
+      "den": 125
+     }
+    },
+    {
+     "start": {
+      "num": 1481,
+      "den": 125
+     },
+     "end": {
+      "num": 12079,
+      "den": 1000
+     }
+    },
+    {
+     "start": {
+      "num": 6223,
+      "den": 500
+     },
+     "end": {
+      "num": 12689,
+      "den": 1000
+     }
+    },
+    {
+     "start": {
+      "num": 328,
+      "den": 25
+     },
+     "end": {
+      "num": 7119,
+      "den": 500
+     }
+    },
+    {
+     "start": {
+      "num": 7479,
+      "den": 500
+     },
+     "end": {
+      "num": 1897,
+      "den": 125
+     }
+    },
+    {
+     "start": {
+      "num": 809,
+      "den": 50
+     },
+     "end": {
+      "num": 4101,
+      "den": 250
+     }
+    },
+    {
+     "start": {
+      "num": 4293,
+      "den": 250
+     },
+     "end": {
+      "num": 431,
+      "den": 25
+     }
+    },
+    {
+     "start": {
+      "num": 4333,
+      "den": 250
+     },
+     "end": {
+      "num": 2173,
+      "den": 125
+     }
+    },
+    {
+     "start": {
+      "num": 17837,
+      "den": 1000
+     },
+     "end": {
+      "num": 9369,
+      "den": 500
+     }
+    },
+    {
+     "start": {
+      "num": 387,
+      "den": 20
+     },
+     "end": {
+      "num": 19691,
+      "den": 1000
+     }
+    }
+   ]
+  },
+  "jar": {
+   "duration": "4.166667s",
+   "width": 1280,
+   "height": 720,
+   "hasAudio": false
+  }
+ },
+ "transcripts": {
+  "take": {
+   "words": [
+    {
+     "text": "Okay,",
+     "start": {
+      "num": 0,
+      "den": 1
+     },
+     "end": {
+      "num": 3,
+      "den": 10
+     }
+    },
+    {
+     "text": "I",
+     "start": {
+      "num": 779,
+      "den": 1000
+     },
+     "end": {
+      "num": 21,
+      "den": 25
+     }
+    },
+    {
+     "text": "locked",
+     "start": {
+      "num": 21,
+      "den": 25
+     },
+     "end": {
+      "num": 51,
+      "den": 50
+     }
+    },
+    {
+     "text": "my",
+     "start": {
+      "num": 51,
+      "den": 50
+     },
+     "end": {
+      "num": 63,
+      "den": 50
+     }
+    },
+    {
+     "text": "phone",
+     "start": {
+      "num": 63,
+      "den": 50
+     },
+     "end": {
+      "num": 79,
+      "den": 50
+     }
+    },
+    {
+     "text": "in",
+     "start": {
+      "num": 79,
+      "den": 50
+     },
+     "end": {
+      "num": 17,
+      "den": 10
+     }
+    },
+    {
+     "text": "A,",
+     "start": {
+      "num": 17,
+      "den": 10
+     },
+     "end": {
+      "num": 19,
+      "den": 10
+     }
+    },
+    {
+     "text": "in",
+     "start": {
+      "num": 57,
+      "den": 25
+     },
+     "end": {
+      "num": 59,
+      "den": 25
+     }
+    },
+    {
+     "text": "a",
+     "start": {
+      "num": 59,
+      "den": 25
+     },
+     "end": {
+      "num": 61,
+      "den": 25
+     }
+    },
+    {
+     "text": "jar,",
+     "start": {
+      "num": 61,
+      "den": 25
+     },
+     "end": {
+      "num": 129,
+      "den": 50
+     }
+    },
+    {
+     "text": "sorry.",
+     "start": {
+      "num": 767,
+      "den": 250
+     },
+     "end": {
+      "num": 163,
+      "den": 50
+     }
+    },
+    {
+     "text": "I",
+     "start": {
+      "num": 4609,
+      "den": 1000
+     },
+     "end": {
+      "num": 117,
+      "den": 25
+     }
+    },
+    {
+     "text": "locked",
+     "start": {
+      "num": 117,
+      "den": 25
+     },
+     "end": {
+      "num": 243,
+      "den": 50
+     }
+    },
+    {
+     "text": "my",
+     "start": {
+      "num": 243,
+      "den": 50
+     },
+     "end": {
+      "num": 127,
+      "den": 25
+     }
+    },
+    {
+     "text": "phone",
+     "start": {
+      "num": 127,
+      "den": 25
+     },
+     "end": {
+      "num": 27,
+      "den": 5
+     }
+    },
+    {
+     "text": "in",
+     "start": {
+      "num": 27,
+      "den": 5
+     },
+     "end": {
+      "num": 277,
+      "den": 50
+     }
+    },
+    {
+     "text": "a",
+     "start": {
+      "num": 277,
+      "den": 50
+     },
+     "end": {
+      "num": 141,
+      "den": 25
+     }
+    },
+    {
+     "text": "jar",
+     "start": {
+      "num": 141,
+      "den": 25
+     },
+     "end": {
+      "num": 29,
+      "den": 5
+     }
+    },
+    {
+     "text": "for",
+     "start": {
+      "num": 29,
+      "den": 5
+     },
+     "end": {
+      "num": 151,
+      "den": 25
+     }
+    },
+    {
+     "text": "30",
+     "start": {
+      "num": 151,
+      "den": 25
+     },
+     "end": {
+      "num": 157,
+      "den": 25
+     }
+    },
+    {
+     "text": "days.",
+     "start": {
+      "num": 157,
+      "den": 25
+     },
+     "end": {
+      "num": 33,
+      "den": 5
+     }
+    },
+    {
+     "text": "My",
+     "start": {
+      "num": 3877,
+      "den": 500
+     },
+     "end": {
+      "num": 196,
+      "den": 25
+     }
+    },
+    {
+     "text": "mom",
+     "start": {
+      "num": 196,
+      "den": 25
+     },
+     "end": {
+      "num": 401,
+      "den": 50
+     }
+    },
+    {
+     "text": "has",
+     "start": {
+      "num": 401,
+      "den": 50
+     },
+     "end": {
+      "num": 208,
+      "den": 25
+     }
+    },
+    {
+     "text": "the",
+     "start": {
+      "num": 208,
+      "den": 25
+     },
+     "end": {
+      "num": 423,
+      "den": 50
+     }
+    },
+    {
+     "text": "key.",
+     "start": {
+      "num": 423,
+      "den": 50
+     },
+     "end": {
+      "num": 433,
+      "den": 50
+     }
+    },
+    {
+     "text": "On",
+     "start": {
+      "num": 997,
+      "den": 100
+     },
+     "end": {
+      "num": 503,
+      "den": 50
+     }
+    },
+    {
+     "text": "day",
+     "start": {
+      "num": 503,
+      "den": 50
+     },
+     "end": {
+      "num": 511,
+      "den": 50
+     }
+    },
+    {
+     "text": "four",
+     "start": {
+      "num": 511,
+      "den": 50
+     },
+     "end": {
+      "num": 262,
+      "den": 25
+     }
+    },
+    {
+     "text": "I",
+     "start": {
+      "num": 262,
+      "den": 25
+     },
+     "end": {
+      "num": 267,
+      "den": 25
+     }
+    },
+    {
+     "text": "tried",
+     "start": {
+      "num": 267,
+      "den": 25
+     },
+     "end": {
+      "num": 272,
+      "den": 25
+     }
+    },
+    {
+     "text": "to",
+     "start": {
+      "num": 272,
+      "den": 25
+     },
+     "end": {
+      "num": 279,
+      "den": 25
+     }
+    },
+    {
+     "text": "break",
+     "start": {
+      "num": 279,
+      "den": 25
+     },
+     "end": {
+      "num": 567,
+      "den": 50
+     }
+    },
+    {
+     "text": "the,",
+     "start": {
+      "num": 567,
+      "den": 50
+     },
+     "end": {
+      "num": 579,
+      "den": 50
+     }
+    },
+    {
+     "text": "no,",
+     "start": {
+      "num": 12079,
+      "den": 1000
+     },
+     "end": {
+      "num": 306,
+      "den": 25
+     }
+    },
+    {
+     "text": "again.",
+     "start": {
+      "num": 12689,
+      "den": 1000
+     },
+     "end": {
+      "num": 129,
+      "den": 10
+     }
+    },
+    {
+     "text": "On",
+     "start": {
+      "num": 7119,
+      "den": 500
+     },
+     "end": {
+      "num": 358,
+      "den": 25
+     }
+    },
+    {
+     "text": "day",
+     "start": {
+      "num": 358,
+      "den": 25
+     },
+     "end": {
+      "num": 29,
+      "den": 2
+     }
+    },
+    {
+     "text": "four,",
+     "start": {
+      "num": 29,
+      "den": 2
+     },
+     "end": {
+      "num": 74,
+      "den": 5
+     }
+    },
+    {
+     "text": "at",
+     "start": {
+      "num": 1897,
+      "den": 125
+     },
+     "end": {
+      "num": 381,
+      "den": 25
+     }
+    },
+    {
+     "text": "two",
+     "start": {
+      "num": 381,
+      "den": 25
+     },
+     "end": {
+      "num": 386,
+      "den": 25
+     }
+    },
+    {
+     "text": "in",
+     "start": {
+      "num": 386,
+      "den": 25
+     },
+     "end": {
+      "num": 781,
+      "den": 50
+     }
+    },
+    {
+     "text": "the",
+     "start": {
+      "num": 781,
+      "den": 50
+     },
+     "end": {
+      "num": 393,
+      "den": 25
+     }
+    },
+    {
+     "text": "morning,",
+     "start": {
+      "num": 393,
+      "den": 25
+     },
+     "end": {
+      "num": 799,
+      "den": 50
+     }
+    },
+    {
+     "text": "I",
+     "start": {
+      "num": 4101,
+      "den": 250
+     },
+     "end": {
+      "num": 412,
+      "den": 25
+     }
+    },
+    {
+     "text": "tried",
+     "start": {
+      "num": 412,
+      "den": 25
+     },
+     "end": {
+      "num": 418,
+      "den": 25
+     }
+    },
+    {
+     "text": "to",
+     "start": {
+      "num": 418,
+      "den": 25
+     },
+     "end": {
+      "num": 847,
+      "den": 50
+     }
+    },
+    {
+     "text": "pick",
+     "start": {
+      "num": 847,
+      "den": 50
+     },
+     "end": {
+      "num": 171,
+      "den": 10
+     }
+    },
+    {
+     "text": "the",
+     "start": {
+      "num": 171,
+      "den": 10
+     },
+     "end": {
+      "num": 173,
+      "den": 10
+     }
+    },
+    {
+     "text": "padlock.",
+     "start": {
+      "num": 173,
+      "den": 10
+     },
+     "end": {
+      "num": 444,
+      "den": 25
+     }
+    },
+    {
+     "text": "With",
+     "start": {
+      "num": 9369,
+      "den": 500
+     },
+     "end": {
+      "num": 94,
+      "den": 5
+     }
+    },
+    {
+     "text": "a",
+     "start": {
+      "num": 94,
+      "den": 5
+     },
+     "end": {
+      "num": 947,
+      "den": 50
+     }
+    },
+    {
+     "text": "fork.",
+     "start": {
+      "num": 947,
+      "den": 50
+     },
+     "end": {
+      "num": 479,
+      "den": 25
+     }
+    }
+   ]
+  }
+ }
+}

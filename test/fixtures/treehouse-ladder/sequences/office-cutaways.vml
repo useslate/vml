@@ -1,0 +1,7 @@
+<Sequence id="office-cutaways">
+  <Storyline>
+    <Clip ref="calendar-build" range="0s..2s" class="p-0.2" />
+    <Gap duration="0.5s" />
+    <Clip ref="phone-drawer" range="8s..9s" />
+  </Storyline>
+</Sequence>

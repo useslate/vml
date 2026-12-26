@@ -1,0 +1,21 @@
+Right here we go again this is the workshop tour take five Ready now
+<Segment id="osqyor" uid="ln_osqyor" class="zoom-to-face p-1.5 jcut-0.8">
+  We took 12 weekends finishing the crooked treehouse ladder Mum says a staircase in miniature
+  <Caption>We took 12 weekends finishing the crooked treehouse ladder. Mum says, a staircase in miniature.</Caption>
+  <Typography color="#ffffff" fontSize={58} fontWeight={700} textAlign="center" />
+  <Animate property="transform.scale">
+    <Keyframe at="start" value={1} />
+    <Keyframe at="end" value={1.08} />
+  </Animate>
+</Segment>
+<Segment id="itieos">
+  sanded rungs and handrails from our garden maple color matched stair treads with rope netting But then the dog climbed it by lunchtime She has slept up there every single night
+  <Caption>Sanded rungs, handrails, color matched stairs, rope netting. Then the dog climbed it by lunchtime.</Caption>
+</Segment>
+So we finally left it there So we finally left it there
+<Segment id="fybixu">
+  So we finally just left it there
+</Segment>
+<Segment id="445bqr" hook="false">
+  And everyone sleeps way more soundly
+</Segment>

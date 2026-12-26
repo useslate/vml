@@ -1,0 +1,12 @@
+import Take from "./transcripts/take.vmlt"
+
+<Asset id="take" file="./take.mp4" transcript="./transcripts/take.vmlt" />
+<Asset id="jar" file="./jar.mp4" />
+
+<Sequence id="main">
+  <Storyline>
+    <Transcript ref={Take} source="take" expose="segments" />
+  </Storyline>
+
+  <Clip ref="jar" range="0s..1.3s" on="key" />
+</Sequence>

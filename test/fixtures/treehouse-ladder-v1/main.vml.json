@@ -1,0 +1,149 @@
+{
+  "version": "vml/facts@1",
+  "assets": {
+    "phone-drawer": {
+      "duration": "12s",
+      "width": 1920,
+      "height": 1080,
+      "proxy": {
+        "path": ".slate/proxies/drawer.mp4",
+        "profile": "h264-1280-v1"
+      },
+      "observations": [
+        {
+          "range": "0s..2s",
+          "text": "camera settles before the phone enters frame"
+        },
+        {
+          "range": "6s..8s",
+          "text": "phone is placed into a drawer"
+        },
+        {
+          "range": "8s..9s",
+          "text": "drawer closes"
+        }
+      ]
+    },
+    "calendar-build": {
+      "duration": "10s",
+      "width": 1920,
+      "height": 1080,
+      "proxy": {
+        "path": ".slate/proxies/calendar.mp4",
+        "profile": "h264-1280-v1"
+      },
+      "observations": [
+        {
+          "range": "0s..2s",
+          "text": "dense calendar view with many time blocks"
+        }
+      ]
+    },
+    "desk-reset": {
+      "duration": "11s",
+      "width": 1920,
+      "height": 1080,
+      "proxy": {
+        "path": ".slate/proxies/desk.mp4",
+        "profile": "h264-1280-v1"
+      },
+      "observations": [
+        {
+          "range": "6s..8s",
+          "text": "hands clear items from the desk"
+        }
+      ]
+    }
+  },
+  "transcripts": {
+    "interview": {
+      "words": [
+        { "text": "Right", "start": { "num": 20000, "den": 1000 }, "end": { "num": 20300, "den": 1000 } },
+        { "text": "here", "start": { "num": 20300, "den": 1000 }, "end": { "num": 20600, "den": 1000 } },
+        { "text": "we", "start": { "num": 20600, "den": 1000 }, "end": { "num": 20900, "den": 1000 } },
+        { "text": "go", "start": { "num": 20900, "den": 1000 }, "end": { "num": 21200, "den": 1000 } },
+        { "text": "again", "start": { "num": 21200, "den": 1000 }, "end": { "num": 21500, "den": 1000 } },
+        { "text": "this", "start": { "num": 21500, "den": 1000 }, "end": { "num": 21800, "den": 1000 } },
+        { "text": "is", "start": { "num": 21800, "den": 1000 }, "end": { "num": 22100, "den": 1000 } },
+        { "text": "the", "start": { "num": 22100, "den": 1000 }, "end": { "num": 22400, "den": 1000 } },
+        { "text": "workshop", "start": { "num": 22400, "den": 1000 }, "end": { "num": 22700, "den": 1000 } },
+        { "text": "tour", "start": { "num": 22700, "den": 1000 }, "end": { "num": 23000, "den": 1000 } },
+        { "text": "take", "start": { "num": 23000, "den": 1000 }, "end": { "num": 23300, "den": 1000 } },
+        { "text": "five", "start": { "num": 23300, "den": 1000 }, "end": { "num": 23600, "den": 1000 } },
+        { "text": "Ready", "start": { "num": 23600, "den": 1000 }, "end": { "num": 23900, "den": 1000 } },
+        { "text": "now", "start": { "num": 23900, "den": 1000 }, "end": { "num": 24200, "den": 1000 } },
+        { "text": "We", "start": { "num": 25857, "den": 1000 }, "end": { "num": 26871, "den": 1000 } },
+        { "text": "took", "start": { "num": 26871, "den": 1000 }, "end": { "num": 3409, "den": 125 } },
+        { "text": "12", "start": { "num": 3409, "den": 125 }, "end": { "num": 27791, "den": 1000 } },
+        { "text": "weekends", "start": { "num": 27791, "den": 1000 }, "end": { "num": 28287, "den": 1000 } },
+        { "text": "finishing", "start": { "num": 28287, "den": 1000 }, "end": { "num": 5747, "den": 200 } },
+        { "text": "the", "start": { "num": 5747, "den": 200 }, "end": { "num": 29183, "den": 1000 } },
+        { "text": "crooked", "start": { "num": 29183, "den": 1000 }, "end": { "num": 5931, "den": 200 } },
+        { "text": "treehouse", "start": { "num": 5931, "den": 200 }, "end": { "num": 30339, "den": 1000 } },
+        { "text": "ladder", "start": { "num": 30339, "den": 1000 }, "end": { "num": 30787, "den": 1000 } },
+        { "text": "Mum", "start": { "num": 30787, "den": 1000 }, "end": { "num": 31707, "den": 1000 } },
+        { "text": "says", "start": { "num": 31707, "den": 1000 }, "end": { "num": 32061, "den": 1000 } },
+        { "text": "a", "start": { "num": 32603, "den": 1000 }, "end": { "num": 16337, "den": 500 } },
+        { "text": "staircase", "start": { "num": 16337, "den": 500 }, "end": { "num": 33429, "den": 1000 } },
+        { "text": "in", "start": { "num": 33429, "den": 1000 }, "end": { "num": 17021, "den": 500 } },
+        { "text": "miniature", "start": { "num": 17021, "den": 500 }, "end": { "num": 854, "den": 25 } },
+        { "text": "sanded", "start": { "num": 1308, "den": 25 }, "end": { "num": 262, "den": 5 } },
+        { "text": "rungs", "start": { "num": 262, "den": 5 }, "end": { "num": 529, "den": 10 } },
+        { "text": "and", "start": { "num": 529, "den": 10 }, "end": { "num": 1336, "den": 25 } },
+        { "text": "handrails", "start": { "num": 1336, "den": 25 }, "end": { "num": 2673, "den": 50 } },
+        { "text": "from", "start": { "num": 2673, "den": 50 }, "end": { "num": 1342, "den": 25 } },
+        { "text": "our", "start": { "num": 1342, "den": 25 }, "end": { "num": 2703, "den": 50 } },
+        { "text": "garden", "start": { "num": 2703, "den": 50 }, "end": { "num": 271, "den": 5 } },
+        { "text": "maple", "start": { "num": 271, "den": 5 }, "end": { "num": 109, "den": 2 } },
+        { "text": "color", "start": { "num": 1379, "den": 25 }, "end": { "num": 2767, "den": 50 } },
+        { "text": "matched", "start": { "num": 2767, "den": 50 }, "end": { "num": 278, "den": 5 } },
+        { "text": "stair", "start": { "num": 278, "den": 5 }, "end": { "num": 2803, "den": 50 } },
+        { "text": "treads", "start": { "num": 2803, "den": 50 }, "end": { "num": 2817, "den": 50 } },
+        { "text": "with", "start": { "num": 2817, "den": 50 }, "end": { "num": 283, "den": 5 } },
+        { "text": "rope", "start": { "num": 283, "den": 5 }, "end": { "num": 569, "den": 10 } },
+        { "text": "netting", "start": { "num": 569, "den": 10 }, "end": { "num": 1429, "den": 25 } },
+        { "text": "But", "start": { "num": 1429, "den": 25 }, "end": { "num": 1452, "den": 25 } },
+        { "text": "then", "start": { "num": 1452, "den": 25 }, "end": { "num": 583, "den": 10 } },
+        { "text": "the", "start": { "num": 583, "den": 10 }, "end": { "num": 2927, "den": 50 } },
+        { "text": "dog", "start": { "num": 2927, "den": 50 }, "end": { "num": 1464, "den": 25 } },
+        { "text": "climbed", "start": { "num": 1464, "den": 25 }, "end": { "num": 1467, "den": 25 } },
+        { "text": "it", "start": { "num": 1467, "den": 25 }, "end": { "num": 1472, "den": 25 } },
+        { "text": "by", "start": { "num": 1472, "den": 25 }, "end": { "num": 591, "den": 10 } },
+        { "text": "lunchtime", "start": { "num": 591, "den": 10 }, "end": { "num": 1486, "den": 25 } },
+        { "text": "She", "start": { "num": 299, "den": 5 }, "end": { "num": 1512, "den": 25 } },
+        { "text": "has", "start": { "num": 1512, "den": 25 }, "end": { "num": 3027, "den": 50 } },
+        { "text": "slept", "start": { "num": 3027, "den": 50 }, "end": { "num": 3043, "den": 50 } },
+        { "text": "up", "start": { "num": 3043, "den": 50 }, "end": { "num": 1532, "den": 25 } },
+        { "text": "there", "start": { "num": 1532, "den": 25 }, "end": { "num": 1537, "den": 25 } },
+        { "text": "every", "start": { "num": 1537, "den": 25 }, "end": { "num": 311, "den": 5 } },
+        { "text": "single", "start": { "num": 3127, "den": 50 }, "end": { "num": 1564, "den": 25 } },
+        { "text": "night", "start": { "num": 1564, "den": 25 }, "end": { "num": 3141, "den": 50 } },
+        { "text": "So", "start": { "num": 63000, "den": 1000 }, "end": { "num": 63300, "den": 1000 } },
+        { "text": "we", "start": { "num": 63300, "den": 1000 }, "end": { "num": 63600, "den": 1000 } },
+        { "text": "finally", "start": { "num": 63600, "den": 1000 }, "end": { "num": 63900, "den": 1000 } },
+        { "text": "left", "start": { "num": 63900, "den": 1000 }, "end": { "num": 64200, "den": 1000 } },
+        { "text": "it", "start": { "num": 64200, "den": 1000 }, "end": { "num": 64500, "den": 1000 } },
+        { "text": "there", "start": { "num": 64500, "den": 1000 }, "end": { "num": 64800, "den": 1000 } },
+        { "text": "So", "start": { "num": 64800, "den": 1000 }, "end": { "num": 65100, "den": 1000 } },
+        { "text": "we", "start": { "num": 65100, "den": 1000 }, "end": { "num": 65400, "den": 1000 } },
+        { "text": "finally", "start": { "num": 65400, "den": 1000 }, "end": { "num": 65700, "den": 1000 } },
+        { "text": "left", "start": { "num": 65700, "den": 1000 }, "end": { "num": 66000, "den": 1000 } },
+        { "text": "it", "start": { "num": 66000, "den": 1000 }, "end": { "num": 66300, "den": 1000 } },
+        { "text": "there", "start": { "num": 66300, "den": 1000 }, "end": { "num": 66600, "den": 1000 } },
+        { "text": "So", "start": { "num": 35483, "den": 500 }, "end": { "num": 17811, "den": 250 } },
+        { "text": "we", "start": { "num": 17811, "den": 250 }, "end": { "num": 35697, "den": 500 } },
+        { "text": "finally", "start": { "num": 35697, "den": 500 }, "end": { "num": 8943, "den": 125 } },
+        { "text": "just", "start": { "num": 8943, "den": 125 }, "end": { "num": 35847, "den": 500 } },
+        { "text": "left", "start": { "num": 35847, "den": 500 }, "end": { "num": 14467, "den": 200 } },
+        { "text": "it", "start": { "num": 14467, "den": 200 }, "end": { "num": 72699, "den": 1000 } },
+        { "text": "there", "start": { "num": 72699, "den": 1000 }, "end": { "num": 18303, "den": 250 } },
+        { "text": "And", "start": { "num": 76353, "den": 1000 }, "end": { "num": 76867, "den": 1000 } },
+        { "text": "everyone", "start": { "num": 76867, "den": 1000 }, "end": { "num": 77079, "den": 1000 } },
+        { "text": "sleeps", "start": { "num": 77079, "den": 1000 }, "end": { "num": 19319, "den": 250 } },
+        { "text": "way", "start": { "num": 19319, "den": 250 }, "end": { "num": 77579, "den": 1000 } },
+        { "text": "more", "start": { "num": 77579, "den": 1000 }, "end": { "num": 19459, "den": 250 } },
+        { "text": "soundly", "start": { "num": 19459, "den": 250 }, "end": { "num": 78169, "den": 1000 } }
+      ]
+    }
+  }
+}
